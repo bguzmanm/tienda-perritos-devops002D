@@ -31,7 +31,7 @@ jobs:
 
       - name: Tag image
         run: |
-          docker tag tienda/front-end:latest ${{ secrets.AWS_ACCOUNT_ID }}.dkr.ecr.${{ secrets.AWS_REGION }}.amazonaws.com/tienda/front-end:latest
+          docker tag front-end:latest ${{ secrets.AWS_ACCOUNT_ID }}.dkr.ecr.${{ secrets.AWS_REGION }}.amazonaws.com/tienda/front-end:latest
 
 
       - name: push image to ECR
